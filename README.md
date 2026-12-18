@@ -16,4 +16,4 @@ I also built a humanoid character animation system for Unreal Engine as my engin
 
 ---
 
-I work with Python, JavaScript, Java, C# and C/C++. From July 2027 I'm looking for a **Junior AI Developer** role, remote or hybrid. I also work with AI coding tools such as Codex and Cursor as part of my everyday workflow.
+I work with Python, JavaScript, Java, C# and C/C++. From July 2027 I'm looking for a **Junior AI Developer** role. I also work with AI coding tools such as Codex and Cursor as part of my everyday workflow.
